@@ -17,7 +17,7 @@ A lightweight Chrome extension that automates repetitive clicking in Taming.io's
 2. Open Google Chrome and navigate to `chrome://extensions/`.
 3. Turn on **Developer mode** using the toggle in the top-right corner.
 4. Click **Load unpacked** in the top-left corner.
-5. Select the extracted folder containing `manifest.json`.
+5. Click the extracted folder and click "Select Folder".
 
 ## Usage
 
