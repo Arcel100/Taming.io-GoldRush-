@@ -31,4 +31,4 @@ This extension only runs on Taming.io and is intended for personal convenience. 
 
 ## License
 
-[MIT](LICENSE)
+This project is licensed under the [MIT License](LICENSE).
