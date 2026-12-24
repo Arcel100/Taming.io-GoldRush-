@@ -30,5 +30,4 @@ A lightweight Chrome extension that automates repetitive clicking in Taming.io's
 This extension only runs on Taming.io and is intended for personal convenience. Game updates or platform rules regarding automation may change at any time.
 
 ## License
-
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
