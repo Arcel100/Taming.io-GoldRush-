@@ -7,8 +7,8 @@ A lightweight Chrome extension that automates repetitive clicking in Taming.io's
 
 ## Features
 
-- **Gold Pile Auto Clicker** — Continuously clicks the gold pile so you don't have to spam your mouse.
-- **Auto Golden Eggs** — Detects and clicks golden eggs as soon as they appear so you never miss a bonus.
+- **Gold Pile Auto Clicker** — Continuously clicks the gold pile so your fingers can take a well needed break 😉.
+- **Auto Golden Eggs** — Detects and clicks golden eggs as soon as they appear so you never miss 'em.
 - **Auto Skip Battles** — Automatically skips battles whenever auto-battle mode is enabled.
 
 ## Installation (Unpacked)
